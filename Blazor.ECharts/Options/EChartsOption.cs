@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record EChartsOption<T>
+    public partial record EChartsOption<T>
     {
         public EChartsBaseOption<T> BaseOption { get; set; }
         public List<EChartsOption<T>> Options { get; set; }

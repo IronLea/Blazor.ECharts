@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series
     /// <summary>
     /// 可以定义 data 的哪个维度被编码成什么。
     /// </summary>
-    public record Encode
+    public partial record Encode
     {
         public object X { get; set; }
         public object Y { get; set; }

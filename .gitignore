@@ -364,3 +364,6 @@ FodyWeavers.xsd
 
 .DS_Store
 .idea
+
+# ECharts documentation data cached by tools/GenerateOptions
+tools/GenerateOptions/doc-data/

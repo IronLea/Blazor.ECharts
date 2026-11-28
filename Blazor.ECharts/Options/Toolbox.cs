@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 工具栏。内置有导出图片，数据视图，动态类型切换，数据区域缩放，重置五个工具。
     /// </summary>
-    public record Toolbox
+    public partial record Toolbox
     {
         public bool? Show { set; get; }
 
@@ -74,12 +74,12 @@ namespace Blazor.ECharts.Options
         public FeatureBrush Brush { set; get; }
     }
 
-    public record FeatureBrush
+    public partial record FeatureBrush
     {
         public List<BrushType> Type { set; get; }
     }
 
-    public record MagicType
+    public partial record MagicType
     {
         public List<MagicTypeType> Type { set; get; }
     }
@@ -87,7 +87,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 数据视图工具，可以展现当前图表所用的数据，编辑后可以动态更新。
     /// </summary>
-    public record DataView
+    public partial record DataView
     {
         /// <summary>
         /// 是否不可编辑（只读）。
@@ -98,7 +98,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 保存为图片
     /// </summary>
-    public record SaveAsImage
+    public partial record SaveAsImage
     {
         /// <summary>
         /// 保存的文件名称，默认使用 title.text 作为名称。
@@ -124,7 +124,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 配置项还原。
     /// </summary>
-    public record Restore
+    public partial record Restore
     {
 
     }
@@ -132,7 +132,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 数据区域缩放。目前只支持直角坐标系的缩放。
     /// </summary>
-    public record FeatureDataZoom
+    public partial record FeatureDataZoom
     {
         /// <summary>
         /// 指定哪些 yAxis 被控制。如果缺省则控制所有的y轴。如果设置为 false 则不控制任何y轴。如果设置成 3 则控制 axisIndex 为 3 的y轴。如果设置为 [0, 3] 则控制 axisIndex 为 0 和 3 的y轴。

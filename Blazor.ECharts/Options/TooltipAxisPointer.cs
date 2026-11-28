@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 坐标轴指示器配置项。
     /// </summary>
-    public class TooltipAxisPointer
+    public partial class TooltipAxisPointer
     {
         /// <summary>
         /// 指示器类型。
@@ -46,7 +46,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 坐标轴指示器的文本标签
     /// </summary>
-    public class AxisPointerLabel
+    public partial class AxisPointerLabel
     {
         /// <summary>
         /// 是否显示文本标签。如果 tooltip.axisPointer.type 设置为 'cross' 则默认显示标签，否则默认不显示。

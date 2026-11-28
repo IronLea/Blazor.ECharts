@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Graph
 {
-    public record GraphLink
+    public partial record GraphLink
     {
         public int Source { get; set; }
         public int Target { get; set; }

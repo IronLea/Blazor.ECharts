@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Radar
 {
-    public record Radar : SeriesBase
+    public partial record Radar : SeriesBase
     {
         public Radar() : base("radar") { }
 

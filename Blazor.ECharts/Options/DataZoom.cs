@@ -130,7 +130,7 @@ namespace Blazor.ECharts.Options
         /// </summary>
         public bool? Realtime { set; get; }
     }
-    public record DataZoomInside : DataZoom
+    public partial record DataZoomInside : DataZoom
     {
         public DataZoomInside() : base("inside") { }
 
@@ -174,14 +174,14 @@ namespace Blazor.ECharts.Options
         /// </summary>
         public bool? PreventDefaultMouseMove { set; get; }
     }
-    public record DataZoomSlider : DataZoom
+    public partial record DataZoomSlider : DataZoom
     {
         public DataZoomSlider() : base("slider") { }
 
         /// <summary>
         /// 组件的背景颜色。
         /// </summary>
-        public string BackgroundColor { get; }
+        public string BackgroundColor { set; get; }
 
         /// <summary>
         /// 数据阴影的样式。

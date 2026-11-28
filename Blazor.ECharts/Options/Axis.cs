@@ -128,14 +128,14 @@ namespace Blazor.ECharts.Options
         public object Interval { get; set; }
         public bool? Show { set; get; }
     }
-    public record XAxis : Axis
+    public partial record XAxis : Axis
     {
         /// <summary>
         /// x 轴的位置。
         /// </summary>
         public PositionX? Position { set; get; }
     }
-    public record YAxis : Axis
+    public partial record YAxis : Axis
     {
         /// <summary>
         /// y 轴的位置。
@@ -143,14 +143,14 @@ namespace Blazor.ECharts.Options
         public PositionY? Position { set; get; }
     }
 
-    public class AxisTick
+    public partial class AxisTick
     {
         public bool? AlignWithLabel { set; get; }
 
         public bool? Show { set; get; }
     }
 
-    public record AxisLabel
+    public partial record AxisLabel
     {
         /// <summary>
         /// 刻度标签的内容格式器，支持字符串模板和回调函数两种形式。
@@ -178,7 +178,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 坐标轴轴线相关设置。
     /// </summary>
-    public class AxisLine
+    public partial class AxisLine
     {
         public bool? Show { set; get; }
 

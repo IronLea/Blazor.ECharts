@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record SeriesBase
+    public partial record SeriesBase
     {
         public SeriesBase(string type, string id = null, string name = null)
         {

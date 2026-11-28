@@ -24,12 +24,13 @@ ECharts配置请参考：
 3. 在`_Imports.razor`中添加`@using Blazor.ECharts.Components`。
 4. 在`wwwroot/index.html`文件的`Head`中引入：
 ```html
-<script src="https://lib.baomitu.com/echarts/5.6.0/echarts.min.js"></script>
+<script src="https://cdn.bootcdn.net/ajax/libs/echarts/6.1.0/echarts.min.js"></script>
 ```
+选项模型按照 ECharts 6.1 的配置项手册补全。手册中标注"从 v6.0.0 开始支持"的配置项（`matrix`、`thumbnail` 等）在 5.x 中不可用。
 **需要使用地图相关功能的则需要额外添加地图js的引用**
 ```html
 <script type="text/javascript" src="https://api.map.baidu.com/api?v=2.0&ak=[Your Key Here]"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/echarts@5/dist/extension/bmap.min.js"></script>
+<script type="text/javascript" src="https://cdn.bootcdn.net/ajax/libs/echarts/6.1.0/extension/bmap.min.js"></script>
 ```
 5. 在`wwwroot/index.html`文件的`Body`中引入：
 ```html
@@ -87,68 +88,66 @@ Position = new JFunc()
 ```
 
 ## 功能实现进度
-- [ ] **公共配置**
+选项模型按照 [ECharts 配置项手册](https://echarts.apache.org/zh/option.html) 的数据核对并补全：手册里列出的组件、系列和配置项，在 `Blazor.ECharts.Options` 下都有对应的类型或属性。补全的部分位于 `Blazor.ECharts/Options/Generated`，属性的 XML 注释取自手册，并附有文档链接。
+
+`data` 数据项的内部结构、`rich` 富文本、格式化函数等取值形态不固定的配置保持为 `object`，按手册中的写法直接赋值即可。
+
+- [x] **公共配置**
   - [x] title
   - [x] legend
-  - [x] grid（部分）
-  - [x] xAxis（部分）
-  - [x] yAxis（部分）
-  - [x] polar（部分）
-  - [x] radiusAxis（部分）
-  - [x] angleAxis（部分）
-  - [x] radar（部分）
+  - [x] grid
+  - [x] xAxis
+  - [x] yAxis
+  - [x] polar
+  - [x] radiusAxis
+  - [x] angleAxis
+  - [x] radar
   - [x] dataZoom
-  - [x] visualMap（部分）
-  - [x] tooltip（部分）
-  - [x] axisPointer（部分）
-  - [x] toolbox（部分）
-  - [ ] brush
-  - [ ] geo
-  - [ ] parallel
-  - [ ] parallelAxis
-  - [ ] singleAxis
+  - [x] visualMap（`VisualMapContinuous` / `VisualMapPiecewise`）
+  - [x] tooltip
+  - [x] axisPointer
+  - [x] toolbox
+  - [x] brush
+  - [x] geo
+  - [x] parallel
+  - [x] parallelAxis
+  - [x] singleAxis
   - [x] timeline
   - [x] graphic
-  - [ ] calendar
-  - [ ] dataset
-  - [ ] aria
-  - [x] series（部分）
-  - [x] color
-  - [x] backgroundColor
-  - [x] textStyle
-  - [x] animation
-  - [x] animationThreshold
-  - [x] animationDuration
-  - [x] animationEasing
-  - [x] animationDelay
-  - [x] animationDurationUpdate
-  - [x] animationEasingUpdate
-  - [x] animationDelayUpdate
-  - [x] blendMode
-  - [x] hoverLayerThreshold
-  - [x] useUTC
-- [ ] **图表**
-  - [x] 折线图（部分）
-  - [x] 柱状图（部分）
-  - [x] 饼图（部分）
-  - [x] 散点图（部分）
-  - [x] 地理坐标/地图（部分）
-  - [x] K线图（部分）
-  - [x] 雷达图（部分）
-  - [ ] 盒须图
-  - [ ] 热力图
-  - [x] 关系图（部分）
-  - [x] 路径图（部分）
-  - [x] 树图（部分）
-  - [x] 矩形树图（部分）
-  - [x] 旭日图（部分）
-  - [ ] 平行坐标系
-  - [x] 桑基图（部分）
-  - [x] 漏斗图（部分）
-  - [x] 仪表盘（部分）
-  - [ ] 象形柱图
-  - [ ] 主题河流图
-  - [ ] 日历坐标系
+  - [x] calendar
+  - [x] dataset
+  - [x] aria
+  - [x] matrix（v6）
+  - [x] thumbnail（v6）
+  - [x] series
+  - [x] color / backgroundColor / textStyle
+  - [x] animation / animationThreshold / animationDuration / animationEasing / animationDelay
+  - [x] animationDurationUpdate / animationEasingUpdate / animationDelayUpdate / stateAnimation
+  - [x] blendMode / hoverLayerThreshold / useUTC / darkMode / media
+- [x] **图表**
+  - [x] 折线图 line
+  - [x] 柱状图 bar
+  - [x] 饼图 pie
+  - [x] 散点图 scatter
+  - [x] 涟漪散点图 effectScatter（`EEffectScatter`）
+  - [x] 地理坐标/地图 map
+  - [x] K线图 candlestick
+  - [x] 雷达图 radar
+  - [x] 盒须图 boxplot
+  - [x] 热力图 heatmap（`EHeatmap`）
+  - [x] 关系图 graph
+  - [x] 路径图 lines
+  - [x] 树图 tree
+  - [x] 矩形树图 treemap
+  - [x] 旭日图 sunburst
+  - [x] 平行坐标系 parallel（`EParallel`）
+  - [x] 桑基图 sankey
+  - [x] 漏斗图 funnel
+  - [x] 仪表盘 gauge
+  - [x] 象形柱图 pictorialBar（`EPictorialBar`）
+  - [x] 主题河流图 themeRiver（`EThemeRiver`）
+  - [x] 和弦图 chord（`EChord`）
+  - [x] 自定义系列 custom（`ECustom`）
   - [x] 词云图(使用方法：[Blazor.ECharts.WordCloud/README.md](Blazor.ECharts.WordCloud/README.md))
 
 ### Nuget Package中没有打包echarts.js的原因

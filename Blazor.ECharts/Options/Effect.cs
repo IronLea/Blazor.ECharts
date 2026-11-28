@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record Effect
+    public partial record Effect
     {
         public int? ConstantSpeed { get; set; }
         public bool? Show { get; set; }

@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Map
 {
-    public record Map : SeriesBase
+    public partial record Map : SeriesBase
     {
         public Map() : base("map") { }
 

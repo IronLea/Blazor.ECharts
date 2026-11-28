@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options.Series
     /// <summary>
     /// 标签的统一布局配置。
     /// </summary>
-    public record LabelLayout
+    public partial record LabelLayout
     {
         /// <summary>
         /// 标签显示的文本

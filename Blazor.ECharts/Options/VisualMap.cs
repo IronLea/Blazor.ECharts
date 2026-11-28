@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record VisualMapPiecewise
+    public partial record VisualMapPiecewise
     {
         public bool? Show { set; get; }
 
@@ -75,7 +75,7 @@ namespace Blazor.ECharts.Options
         /// </summary>
         public object InRange { set; get; }
     }
-    public record OutOfRange
+    public partial record OutOfRange
     {
         /// <summary>
         /// 图元的颜色。

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public class Polar
+    public partial class Polar
     {
         public List<object> Center { set; get; }
     }

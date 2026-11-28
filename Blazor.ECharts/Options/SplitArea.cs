@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public class SplitArea
+    public partial class SplitArea
     {
         /// <summary>
         /// 是否显示分隔线。

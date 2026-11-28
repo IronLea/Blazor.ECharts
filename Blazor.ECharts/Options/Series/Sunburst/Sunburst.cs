@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Sunburst
     /// <summary>
     /// 旭日图
     /// </summary>
-    public record Sunburst : SeriesBase
+    public partial record Sunburst : SeriesBase
     {
         public Sunburst() : base("sunburst") { }
         /// <summary>

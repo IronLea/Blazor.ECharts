@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Candlestick
     /// <summary>
     /// K线图
     /// </summary>
-    public record Candlestick : SeriesBase
+    public partial record Candlestick : SeriesBase
     {
         public Candlestick() : base("candlestick") { }
 

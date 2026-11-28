@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Bar
     /// <summary>
     /// 柱状图
     /// </summary>
-    public record Bar : SeriesBase
+    public partial record Bar : SeriesBase
     {
         public Bar() : base("bar") { }
 

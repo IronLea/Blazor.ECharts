@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Pie
     /// <summary>
     /// 饼图
     /// </summary>
-    public record Pie : SeriesBase
+    public partial record Pie : SeriesBase
     {
         public Pie() : base("pie") { }
 
