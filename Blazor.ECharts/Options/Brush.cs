@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public class Brush
+    public partial class Brush
     {
         /// <summary>
         /// 指定哪些 xAxisIndex 可以被刷选。

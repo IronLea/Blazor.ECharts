@@ -17,6 +17,7 @@ namespace Blazor.ECharts.Options
                 DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
                 Converters =
                 {
+                    new FillColorRepeatConverter(),       // 要排在通用枚举转换器前面，否则可空枚举属性会被它先匹配走
                     new JsonStringEnumConverter(JsonNamingPolicy.CamelCase),
                     new JFuncConverter(),
                     new Array2DConverter()

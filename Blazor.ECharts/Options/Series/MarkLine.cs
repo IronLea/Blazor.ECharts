@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options.Series
     /// <summary>
     /// 图表标线。
     /// </summary>
-    public record MarkLine
+    public partial record MarkLine
     {
         public bool Animation { set; get; }
         

@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record LineStyle : AreaStyle
+    public partial record LineStyle : AreaStyle
     {
         /// <summary>
         /// 线宽。

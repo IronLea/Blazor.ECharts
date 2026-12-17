@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Boxplot
 {
-    public record Boxplot : SeriesBase
+    public partial record Boxplot : SeriesBase
     {
         public Boxplot() : base("boxplot") { }
     }

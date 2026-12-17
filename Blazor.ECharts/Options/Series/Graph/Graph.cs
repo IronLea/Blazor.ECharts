@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options.Series.Graph
     /// <summary>
     /// 关系图
     /// </summary>
-    public record Graph : SeriesBase
+    public partial record Graph : SeriesBase
     {
         public Graph() : base("graph") { }
         public Layout Layout { get; set; }

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series
 {
-    public record Detail
+    public partial record Detail
     {
         public object Formatter { set; get; }
     }

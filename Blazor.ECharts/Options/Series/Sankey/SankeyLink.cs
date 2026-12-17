@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Sankey
 {
-    public record SankeyLink
+    public partial record SankeyLink
     {
         public string Source { get; set; }
         public string Target { get; set; }

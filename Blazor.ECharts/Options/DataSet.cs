@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record DataSet
+    public partial record DataSet
     {
         public string[] Dimensions { get; set; }
         public dynamic Source { get; set; }

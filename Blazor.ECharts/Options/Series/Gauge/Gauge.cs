@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Gauge
     /// <summary>
     /// 仪表盘
     /// </summary>
-    public record Gauge : SeriesBase
+    public partial record Gauge : SeriesBase
     {
         public Gauge() : base("gauge") { }
         public Detail Detail { get; set; }

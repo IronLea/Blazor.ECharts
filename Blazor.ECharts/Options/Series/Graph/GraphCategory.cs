@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series.Graph
 {
-    public record GraphCategory
+    public partial record GraphCategory
     {
         public string Name { get; set; }
         public ItemStyle ItemStyle { get; set; }

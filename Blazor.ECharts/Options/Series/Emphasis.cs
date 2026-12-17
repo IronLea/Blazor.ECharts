@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series
 {
-    public record Emphasis
+    public partial record Emphasis
     {
         /// <summary>
         /// 

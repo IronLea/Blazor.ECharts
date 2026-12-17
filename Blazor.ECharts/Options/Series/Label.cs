@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series
 {
-    public record Label
+    public partial record Label
     {
         /// <summary>
         /// 是否显示标签。

@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record Radar
+    public partial record Radar
     {
         /// <summary>
         /// 雷达图每个指示器名称的配置项。

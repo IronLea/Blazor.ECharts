@@ -41,7 +41,12 @@ namespace Blazor.ECharts.Options.Enum
 
         Middle,
 
-        Bottom
+        Bottom,
+
+        /// <summary>
+        /// auto
+        /// </summary>
+        Auto,
     }
 
     public enum AxisType
@@ -171,7 +176,22 @@ namespace Blazor.ECharts.Options.Enum
         /// <summary>
         /// 使用地理坐标系，通过 geoIndex 指定相应的地理坐标系组件。
         /// </summary>
-        Geo
+        Geo,
+
+        /// <summary>
+        /// calendar
+        /// </summary>
+        Calendar,
+
+        /// <summary>
+        /// matrix
+        /// </summary>
+        Matrix,
+
+        /// <summary>
+        /// singleAxis
+        /// </summary>
+        SingleAxis,
     }
 
     /// <summary>
@@ -202,10 +222,19 @@ namespace Blazor.ECharts.Options.Enum
 
     public enum FillColorRepeat
     {
+        /// <summary>
+        /// 只横向平铺（'repeat-x'）
+        /// </summary>
         RepeatX,
 
+        /// <summary>
+        /// 只纵向平铺（'repeat-y'）
+        /// </summary>
         RepeatY,
 
+        /// <summary>
+        /// 不平铺（'no-repeat'）
+        /// </summary>
         NoRepeat
     }
 
@@ -298,7 +327,12 @@ namespace Blazor.ECharts.Options.Enum
         /// </summary>
         Start,
 
-        End
+        End,
+
+        /// <summary>
+        /// auto
+        /// </summary>
+        Auto,
     }
 
     /// <summary>
@@ -352,7 +386,17 @@ namespace Blazor.ECharts.Options.Enum
         /// <summary>
         ///  取过滤点的和
         /// </summary>
-        Sum
+        Sum,
+
+        /// <summary>
+        /// lttb
+        /// </summary>
+        Lttb,
+
+        /// <summary>
+        /// minmax
+        /// </summary>
+        Minmax,
     }
 
     /// <summary>
@@ -430,6 +474,12 @@ namespace Blazor.ECharts.Options.Enum
         /// <summary>
         /// 饼图扇区外侧，通过视觉引导线连到相应的扇区。
         /// </summary>
+        Outside,
+
+        /// <summary>
+        /// 拼写错误，会序列化成 'uutside'。请改用 <see cref="Outside"/>。
+        /// </summary>
+        [Obsolete("拼写错误，会序列化成 \"uutside\"，请改用 " + nameof(Outside))]
         Uutside,
 
         /// <summary>
@@ -455,7 +505,62 @@ namespace Blazor.ECharts.Options.Enum
         /// <summary>
         /// 叶子节点的标签在节点右边
         /// </summary>
-        Right
+        Right,
+
+        /// <summary>
+        /// 自动
+        /// </summary>
+        Auto,
+
+        /// <summary>
+        /// 标签在图形左侧
+        /// </summary>
+        Left,
+
+        /// <summary>
+        /// 标签在图形下方
+        /// </summary>
+        Bottom,
+
+        /// <summary>
+        /// 图形内部上方
+        /// </summary>
+        InsideTop,
+
+        /// <summary>
+        /// 图形内部下方
+        /// </summary>
+        InsideBottom,
+
+        /// <summary>
+        /// 图形内部左侧
+        /// </summary>
+        InsideLeft,
+
+        /// <summary>
+        /// 图形内部右侧
+        /// </summary>
+        InsideRight,
+
+        /// <summary>
+        /// 图形内部左上
+        /// </summary>
+        InsideTopLeft,
+
+        /// <summary>
+        /// 图形内部右上
+        /// </summary>
+        InsideTopRight,
+
+        /// <summary>
+        /// 图形内部左下
+        /// </summary>
+        InsideBottomLeft,
+
+        /// <summary>
+        /// 图形内部右下
+        /// </summary>
+        InsideBottomRight,
     }
 
     /// <summary>

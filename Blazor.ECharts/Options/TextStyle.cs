@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public class TextStyle
+    public partial class TextStyle
     {
         /// <summary>
         /// 主标题文字的颜色。

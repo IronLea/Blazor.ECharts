@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record Graphic
+    public partial record Graphic
     {
         public Graphic() { }
         public Graphic(string type) { Type = type; }
@@ -68,7 +68,7 @@ namespace Blazor.ECharts.Options
         /// </summary>
         public object Rotation { set; get; }
     }
-    public record GraphicGroup : Graphic
+    public partial record GraphicGroup : Graphic
     {
         public GraphicGroup() : base("group") { }
 
@@ -77,7 +77,7 @@ namespace Blazor.ECharts.Options
         /// </summary>
         public List<object> Children { set; get; }
     }
-    public record GraphicImage : Graphic
+    public partial record GraphicImage : Graphic
     {
         public GraphicImage() : base("image") { }
     }
@@ -93,13 +93,13 @@ namespace Blazor.ECharts.Options
         public JFunc Onmousemove { get; set; }
         public JFunc Onmouseout { get; set; }
     }
-    public record GraphicCircleShape
+    public partial record GraphicCircleShape
     {
         public int? Cx { get; set; }
         public int? Cy { get; set; }
         public double? R { get; set; }
     }
-    public record GraphicStyle
+    public partial record GraphicStyle
     {
         /// <summary>
         /// 图片的内容，可以是图片的 URL，也可以是 dataURI.

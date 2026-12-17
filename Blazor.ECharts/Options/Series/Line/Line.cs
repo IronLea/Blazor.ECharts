@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options.Series.Line
     /// <summary>
     /// 折线图
     /// </summary>
-    public record Line : SeriesBase
+    public partial record Line : SeriesBase
     {
         public Line() : base("line") { }
 

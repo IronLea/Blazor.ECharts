@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options.Series
 {
-    public record ItemStyle
+    public partial record ItemStyle
     {
         /// <summary>
         /// 图形的颜色。 默认从全局调色盘 option.color 获取颜色。

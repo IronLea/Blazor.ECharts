@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 图例组件。
     /// </summary>
-    public class Legend
+    public partial class Legend
     {
         /// <summary>
         /// 组件 ID。默认不指定。指定则可用于在 option 或者 API 中引用组件。
@@ -308,7 +308,7 @@ namespace Blazor.ECharts.Options
         public int? SelectorButtonGap { set; get; }
     }
 
-    public class SelectorLabel
+    public partial class SelectorLabel
     {
         /// <summary>
         /// 是否显示标签。

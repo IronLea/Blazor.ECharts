@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record HandleStyle : AreaStyle
+    public partial record HandleStyle : AreaStyle
     {
         /// <summary>
         /// 图形的描边颜色。支持的颜色格式同 color，不支持回调函数。

@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 极坐标系的径向轴。
     /// </summary>
-    public class RadiusAxis
+    public partial class RadiusAxis
     {
         /// <summary>
         /// 坐标轴刻度最小值。

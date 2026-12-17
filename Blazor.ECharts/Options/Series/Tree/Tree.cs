@@ -9,7 +9,7 @@ namespace Blazor.ECharts.Options.Series.Tree
     /// <summary>
     /// 树图
     /// </summary>
-    public record Tree : SeriesBase, IPosition
+    public partial record Tree : SeriesBase, IPosition
     {
         public Tree() : base("tree") { }
 

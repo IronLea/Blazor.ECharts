@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options.Series.Funnel
     /// <summary>
     /// 漏斗图
     /// </summary>
-    public record Funnel : SeriesBase, IPosition
+    public partial record Funnel : SeriesBase, IPosition
     {
         public Funnel() : base("funnel") { }
         /// <summary>

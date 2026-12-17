@@ -5,7 +5,7 @@ namespace Blazor.ECharts.Options;
 /// <summary>
 /// 坐标轴名称的文字样式
 /// </summary>
-public class NameTextStyle
+public partial class NameTextStyle
 {
     /// <summary>
     /// 坐标轴名称的颜色

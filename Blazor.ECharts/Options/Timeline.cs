@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Blazor.ECharts.Options
 {
-    public record Timeline
+    public partial record Timeline
     {
         public List<object> Data { set; get; }
     }

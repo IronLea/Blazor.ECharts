@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 极坐标系的角度轴。
     /// </summary>
-    public class AngleAxis
+    public partial class AngleAxis
     {
         /// <summary>
         /// 坐标轴类型。

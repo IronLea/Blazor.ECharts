@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 这是坐标轴指示器（axisPointer）的全局公用设置。
     /// </summary>
-    public class AxisPointer
+    public partial class AxisPointer
     {
         /// <summary>
         /// 组件 ID。默认不指定。指定则可用于在 option 或者 API 中引用组件。

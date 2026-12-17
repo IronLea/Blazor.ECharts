@@ -10,7 +10,7 @@ namespace Blazor.ECharts.Options
     /// <summary>
     /// 提示框组件。
     /// </summary>
-    public class Tooltip
+    public partial class Tooltip
     {
         /// <summary>
         /// 是否显示提示框组件，包括提示框浮层和 axisPointer
